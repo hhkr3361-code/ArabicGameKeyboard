@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#121212</color>
+    <color name="key_normal">#2C2C2E</color>
+    <color name="key_special">#232325</color>
+    <color name="accent_active">#4CAF50</color>
+    <color name="accent_decompose">#FF9800</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_dim">#9E9E9E</color>
+</resources>
